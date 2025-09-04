@@ -1,0 +1,18 @@
+{
+  "sensorInput": [
+    {
+      "port": "COM3",
+      "sensor": {
+        "value": [
+          30
+        ],
+        "name": "Potenciômetro"
+      },
+      "ledList": {
+        "ledRed": false,
+        "ledYellow": false
+      },
+      "id": 1
+    }
+  ]
+}
